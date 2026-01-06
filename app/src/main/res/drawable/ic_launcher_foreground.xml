@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <group android:translateY="20">
+
+        <!-- Back Log -->
+        <group
+            android:pivotX="256"
+            android:pivotY="405"
+            android:rotation="-10">
+            <path
+                android:fillColor="#5D4037"
+                android:pathData="M161.4,380H351.4A25,25 0 0 1 376.4,405V405A25,25 0 0 1 351.4,430H161.4A25,25 0 0 1 136.4,405V405A25,25 0 0 1 161.4,380Z" />
+        </group>
+
+        <!-- Front Log -->
+        <group
+            android:pivotX="256"
+            android:pivotY="405"
+            android:rotation="10">
+            <path
+                android:fillColor="#8D6E63"
+                android:pathData="M161.4,380H351.4A25,25 0 0 1 376.4,405V405A25,25 0 0 1 351.4,430H161.4A25,25 0 0 1 136.4,405V405A25,25 0 0 1 161.4,380Z" />
+        </group>
+
+        <!-- Outer Flame -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M256,410C170,410 110,330 110,230C110,156.5 152,104.5 186,70C205.5,50.5 220,30 220,30C220,30 230,75 256,90C282,75 292,30 292,30C292,30 306.5,50.5 326,70C360,104.5 402,156.5 402,230C402,330 342,410 256,410Z" />
+
+        <!-- Inner Flame -->
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M256,390C295,390 326,354 326,300C326,260 305,235 288,220C275,208 270,190 270,190C270,190 263.5,210 256,215C248.5,210 242,190 242,190C242,190 237,208 224,220C207,235 186,260 186,300C186,354 217,390 256,390Z" />
+    </group>
+</vector>
+
+
